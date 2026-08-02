@@ -6,9 +6,14 @@
  */
 
 import { Config } from "@remotion/cli/config";
-import { enableTailwind } from '@remotion/tailwind-v4';
 
 Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
-Config.overrideWebpackConfig(enableTailwind);
+Config.setCodec("h264");
+Config.setAudioCodec("aac");
+Config.setAudioBitrate("192k");
+Config.setPixelFormat("yuv420p");
+Config.setCrf(18);
+Config.setX264Preset("medium");
+Config.setColorSpace("bt709");

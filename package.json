@@ -1,17 +1,22 @@
 {
   "name": "endgame-marketing-video",
   "version": "1.0.0",
-  "description": "My Remotion video",
+  "description": "Editable Coach Dinosaur Android app marketing video",
   "repository": {},
   "license": "UNLICENSED",
   "private": true,
   "dependencies": {
     "@remotion/cli": "4.0.503",
+    "@remotion/fonts": "4.0.503",
+    "@remotion/media": "4.0.503",
+    "@remotion/transitions": "4.0.503",
+    "jsqr": "1.4.0",
+    "pngjs": "7.0.0",
+    "qrcode.react": "4.2.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "remotion": "4.0.503",
-    "@remotion/tailwind-v4": "4.0.503",
-    "tailwindcss": "4.0.0"
+    "zod": "4.4.3"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.503",
@@ -24,6 +29,11 @@
   "scripts": {
     "dev": "remotion studio",
     "build": "remotion bundle",
+    "render:coming-soon:raw": "remotion render EndgamePromo-ComingSoon out/coach-dinosaur-coming-soon.raw.mp4",
+    "render:google-play:raw": "remotion render EndgamePromo-GooglePlay out/coach-dinosaur-google-play.raw.mp4",
+    "finalize": "node scripts/finalize-exact-duration.mjs",
+    "verify:media": "node scripts/verify-media.mjs",
+    "verify:qr": "node scripts/verify-qr.mjs",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"
   },
